@@ -22,7 +22,7 @@ body {
 a { color: inherit; text-underline-offset: .25em; }
 a:hover { color: var(--tomato); }
 a:focus-visible { outline: 3px solid var(--tomato); outline-offset: 4px; }
-img, svg { display: block; max-width: 100%; }
+img { display: block; max-width: 100%; }
 h1, h2, h3, p, ul, figure { margin: 0; }
 h1, h2, h3 { line-height: 1.4; text-wrap: balance; }
 
@@ -39,19 +39,11 @@ h1, h2, h3 { line-height: 1.4; text-wrap: balance; }
 /* トップ */
 .hero { padding: 3.5rem 0 3rem; }
 .hero h1 { font-size: clamp(4rem, 13vw, 8.5rem); line-height: 1; letter-spacing: -.04em; }
-.hero figure { margin-top: 1.5rem; }
-.hero svg { width: 100%; height: clamp(9rem, 22vw, 15rem); }
-.hero path { fill: none; vector-effect: non-scaling-stroke; }
-.n1 { stroke: var(--line); stroke-width: 2; }
-.n3 { stroke: var(--sage); stroke-width: 2; }
-.n15 { stroke: var(--tomato); stroke-width: 2.5; }
 figcaption { margin-top: .75rem; color: var(--muted); font-size: .85rem; }
 
 /* 見出しを左、内容を右に置く区画 */
 .block { padding: 3rem 0; border-top: 1px solid var(--line); }
 .block h2 { font-size: 1.5rem; margin-bottom: 1.5rem; }
-.plain { padding: 0; list-style: none; }
-.plain li + li { margin-top: .5rem; }
 @media (min-width: 800px) {
   .block { display: grid; grid-template-columns: 15rem minmax(0, 1fr); gap: 2rem; }
   .block h2 { margin: 0; }
@@ -73,7 +65,5 @@ figcaption { margin-top: .75rem; color: var(--muted); font-size: .85rem; }
 .dish img { width: 100%; max-width: 32rem; height: auto; }
 .dish .note { margin-top: 1rem; }
 .dish a.more { display: inline-block; margin-top: 1rem; font-weight: 600; }
-
-footer { border-top: 1px solid var(--line); padding: 2rem 0 3rem; font-size: .9rem; }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
