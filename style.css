@@ -41,6 +41,8 @@ h1, h2, h3 { line-height: 1.4; text-wrap: balance; }
 .hero h1 { font-size: clamp(4rem, 13vw, 8.5rem); line-height: 1; letter-spacing: -.04em; }
 figcaption { margin-top: .75rem; color: var(--muted); font-size: .85rem; }
 
+.hero p { margin-top: 1.5rem; font-size: 1.1rem; }
+
 /* 見出しを左、内容を右に置く区画 */
 .block { padding: 3rem 0; border-top: 1px solid var(--line); }
 .block h2 { font-size: 1.5rem; margin-bottom: 1.5rem; }
