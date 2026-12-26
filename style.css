@@ -1,12 +1,11 @@
 /* 全ページ共通のスタイル */
 :root {
-  --stone: #e9eaeb;
-  --plate: #ffffff;
-  --ink: #23272b;
-  --muted: #5a6168;
-  --line: #c6cacd;
+  --cream: #faf3e1;
+  --ink: #2b2620;
+  --muted: #665c4d;
+  --line: #d9ccb0;
   --tomato: #b5391c;
-  --sage: #8c9279;
+  --sage: #858b68;
   --page: 68rem;
   color-scheme: light;
 }
@@ -14,7 +13,7 @@
 html { scroll-behavior: smooth; scroll-padding-top: 5rem; -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
-  background: var(--stone);
+  background: var(--cream);
   color: var(--ink);
   font-family: "Hiragino Sans", "Noto Sans JP", "Yu Gothic Medium", "Yu Gothic", Meiryo, sans-serif;
   font-size: 1rem;
@@ -30,7 +29,7 @@ h1, h2, h3 { line-height: 1.4; text-wrap: balance; }
 .wrap { max-width: var(--page); margin: 0 auto; padding: 0 1.5rem; }
 
 /* ナビゲーション */
-.site-nav { position: sticky; top: 0; z-index: 10; background: var(--stone); border-bottom: 1px solid var(--line); }
+.site-nav { position: sticky; top: 0; z-index: 10; background: var(--cream); border-bottom: 1px solid var(--line); }
 .site-nav .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; column-gap: 2rem; }
 .brand { font-size: 1.25rem; font-weight: 700; text-decoration: none; padding: .6rem 0; }
 .site-nav ul { display: flex; flex-wrap: wrap; column-gap: 1.5rem; padding: 0; list-style: none; }
