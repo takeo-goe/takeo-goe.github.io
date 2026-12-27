@@ -7,18 +7,38 @@
   --tomato: #b5391c;
   --sage: #858b68;
   --page: 68rem;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, "Roboto Mono", "Noto Sans Mono", monospace;
   color-scheme: light;
 }
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 5rem; -webkit-text-size-adjust: 100%; }
+html { background: var(--cream); scroll-behavior: smooth; scroll-padding-top: 5rem; -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
-  background: var(--cream);
+  position: relative;
   color: var(--ink);
   font-family: "Hiragino Sans", "Noto Sans JP", "Yu Gothic Medium", "Yu Gothic", Meiryo, sans-serif;
   font-size: 1rem;
   line-height: 1.9;
 }
+
+/* ページ上部だけに薄い方眼を敷き、下に向かって消す */
+body::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 30rem;
+  z-index: -1;
+  background-image:
+    linear-gradient(var(--line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--line) 1px, transparent 1px);
+  background-size: 1.5rem 1.5rem;
+  background-position: center top;
+  opacity: .55;
+  -webkit-mask-image: linear-gradient(#000 35%, transparent);
+  mask-image: linear-gradient(#000 35%, transparent);
+}
+
+h1, h2, .site-nav, .meta, .tag, figcaption { font-family: var(--mono); }
 a { color: inherit; text-underline-offset: .25em; }
 a:hover { color: var(--tomato); }
 a:focus-visible { outline: 3px solid var(--tomato); outline-offset: 4px; }
@@ -38,7 +58,7 @@ h1, h2, h3 { line-height: 1.4; text-wrap: balance; }
 
 /* トップ */
 .hero { padding: 3.5rem 0 3rem; }
-.hero h1 { font-size: clamp(4rem, 13vw, 8.5rem); line-height: 1; letter-spacing: -.04em; }
+.hero h1 { font-size: clamp(4rem, 13vw, 8.5rem); line-height: 1; margin-left: -.045em; letter-spacing: -.08em; }
 figcaption { margin-top: .75rem; color: var(--muted); font-size: .85rem; }
 
 .hero p { margin-top: 1.5rem; font-size: 1.1rem; }
@@ -55,6 +75,8 @@ figcaption { margin-top: .75rem; color: var(--muted); font-size: .85rem; }
 .notes { padding: 0; list-style: none; }
 .notes li + li { margin-top: 2.25rem; }
 .notes a { display: inline-block; font-size: 1.15rem; font-weight: 600; line-height: 1.6; text-decoration-color: var(--sage); text-decoration-thickness: 2px; }
+.notes a:hover { background: var(--tomato); color: var(--cream); text-decoration-color: transparent; }
+.tag { display: inline-block; margin-left: .7rem; padding: 0 .45rem; border: 1px solid currentColor; border-radius: 3px; font-size: .72rem; font-weight: 500; line-height: 1.6; vertical-align: .15em; white-space: nowrap; }
 .notes .meta { color: var(--muted); font-size: .85rem; }
 .notes .abstract { margin-top: .5rem; max-width: 42rem; }
 
@@ -64,7 +86,19 @@ figcaption { margin-top: .75rem; color: var(--muted); font-size: .85rem; }
 .page-head p { margin-top: 1rem; }
 
 /* 料理 */
-.dish img { width: 100%; max-width: 32rem; height: auto; }
+.dish img { width: 100%; height: auto; }
+/* 写真の四隅に付ける位置合わせの印 */
+.frame {
+  --m: linear-gradient(var(--tomato) 0 0);
+  max-width: 34rem;
+  padding: .75rem;
+  background:
+    var(--m) 0 0 / 1.25rem 2px, var(--m) 0 0 / 2px 1.25rem,
+    var(--m) 100% 0 / 1.25rem 2px, var(--m) 100% 0 / 2px 1.25rem,
+    var(--m) 0 100% / 1.25rem 2px, var(--m) 0 100% / 2px 1.25rem,
+    var(--m) 100% 100% / 1.25rem 2px, var(--m) 100% 100% / 2px 1.25rem;
+  background-repeat: no-repeat;
+}
 .dish .note { margin-top: 1rem; }
 .dish a.more { display: inline-block; margin-top: 1rem; font-weight: 600; }
 
