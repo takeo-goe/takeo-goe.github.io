@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ttt - Portfolio</title>
-  <link rel="stylesheet" href="style.css?v=aec3424a">
+  <link rel="stylesheet" href="style.css?v=30e5571f">
 </head>
 <body>
   <nav class="site-nav" aria-label="Main">
@@ -22,20 +22,38 @@
       <h1>ttt</h1>
       <p>I am an undergraduate physics student. This site holds my study notes and a record of my cooking.</p>
 
-      <!-- 飾り: 区切り線の上を往復するダックスフント -->
+      <!-- 飾り: 区切り線の上を往復するシルバーダップルのダックスフント -->
       <div class="lane" aria-hidden="true">
         <div class="walk">
           <svg class="dog" viewBox="0 0 160 80" focusable="false">
+            <defs><clipPath id="dog-coat"><path d="M28 47C28 36 36 33 47 34C66 36 84 35 97 33C107 31 111 24 115 17C120 9 132 9 138 16C142 21 149 23 154 26C158 29 156 35 150 35C142 36 135 36 130 38C125 43 122 52 115 58C108 63 98 61 88 60C72 59 62 61 48 62C35 63 28 57 28 47Z"/></clipPath></defs>
             <g class="far">
-              <path class="leg a" d="M45 50v26h7"/>
-              <path class="leg b" d="M107 50v26h7"/>
+              <g class="leg a"><path class="tan" d="M45 50v26h7"/><path class="thigh" d="M45 50v9"/></g>
+              <g class="leg b"><path class="tan" d="M107 50v26h7"/><path class="thigh" d="M107 50v9"/></g>
             </g>
             <path class="tail" d="M34 42Q18 38 9 20"/>
             <path class="coat" d="M28 47C28 36 36 33 47 34C66 36 84 35 97 33C107 31 111 24 115 17C120 9 132 9 138 16C142 21 149 23 154 26C158 29 156 35 150 35C142 36 135 36 130 38C125 43 122 52 115 58C108 63 98 61 88 60C72 59 62 61 48 62C35 63 28 57 28 47Z"/>
-            <path class="leg b" d="M38 50v26h7"/>
-            <path class="leg a" d="M100 50v26h7"/>
+            <g clip-path="url(#dog-coat)">
+              <path class="points" d="M139 27C146 25 152 24 160 24V40H128C130 35 134 30 139 27Z"/>
+              <path class="points" d="M126 43C120 45 114 50 111 63H124Z"/>
+              <path class="patch" d="M27 36C33 31 41 32 44 37C46 42 40 43 38 47C35 51 29 49 26 46Z"/>
+              <path class="patch" d="M53 32C60 30 70 32 72 37C73 42 66 41 63 45C59 49 54 45 55 41C55 38 50 36 53 32Z"/>
+              <path class="patch" d="M80 47C85 43 92 45 94 50C95 55 88 57 84 55C80 54 77 50 80 47Z"/>
+              <path class="patch" d="M86 32C92 31 100 30 102 34C103 38 97 40 93 39C89 38 84 36 86 32Z"/>
+              <path class="patch" d="M57 55C61 52 67 54 68 57C68 60 62 62 58 60C55 59 55 57 57 55Z"/>
+              <path class="patch" d="M126 8C132 8 138 12 139 16C136 18 133 15 130 16C127 16 124 12 126 8Z"/>
+              <circle class="patch" cx="49" cy="50" r="2.2"/>
+              <circle class="patch" cx="76" cy="38" r="1.6"/>
+              <circle class="patch" cx="73" cy="51" r="1.8"/>
+              <circle class="patch" cx="108" cy="42" r="2"/>
+              <circle class="patch" cx="40" cy="56" r="1.7"/>
+            </g>
+            <g class="leg b"><path class="tan" d="M38 50v26h7"/><path class="thigh" d="M38 50v9"/></g>
+            <g class="leg a"><path class="tan" d="M100 50v26h7"/><path class="thigh" d="M100 50v9"/></g>
             <path class="collar" d="M108 29L123 42"/>
             <path class="ear" d="M119 14C111 16 108 27 111 36C113 41 121 40 123 34C125 27 126 17 119 14Z"/>
+            <path class="fleck" d="M115 21C118 19 120 22 118 25C117 28 113 27 113 25ZM116 32C118 30 120 32 119 34C118 36 115 35 116 32Z"/>
+            <circle class="points" cx="136.5" cy="16.8" r="1.5"/>
             <circle class="dark" cx="135" cy="20.5" r="1.9"/>
             <ellipse class="dark" cx="154.5" cy="27.5" rx="3.2" ry="2.7"/>
           </svg>
